@@ -1,4 +1,3 @@
-
 # Environment files
 .env
 .env.*
@@ -18,4 +17,53 @@ build/
 modules/
 Module/
 *.module
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+Thumbs.db
+.DS_Store
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Compiled files
+*.js.map
+*.css.map
+
+# Secret and config files
+secrets.json
+config.local.json
+.npmrc
 
